@@ -26,6 +26,8 @@ A bus, in computing and digital technology, is an electronic pathway through whi
 4. **Transceivers**: Convert the digital signals from the CAN controller to the differential signals used on the CAN bus.
 
 ## CAN Bus Communication:
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/CAN-bus-frame-with-stuff-bit-and-correct-CRC.png/880px-CAN-bus-frame-with-stuff-bit-and-correct-CRC.png">
+
 1. **Frames**: Communication is carried out in frames (or messages), and there are four types:
     - **Data Frame**: Contains the actual data to be transmitted.
     - **Remote Frame**: A request for data from another node.
@@ -69,5 +71,7 @@ A bus, in computing and digital technology, is an electronic pathway through whi
 
 # References
 https://en.wikipedia.org/wiki/CAN_bus
+
 https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial
+
 https://forum.digikey.com/t/overview-of-the-can-bus-protocol/21170
