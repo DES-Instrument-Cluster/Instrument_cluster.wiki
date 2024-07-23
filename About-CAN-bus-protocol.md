@@ -15,6 +15,10 @@ A bus, in computing and digital technology, is an electronic pathway through whi
 4. **Multi-Master Capability**: Any device (node) can initiate communication with other nodes on the network, allowing for a decentralized network structure.
 5. **Prioritization**: Messages are prioritized via an identifier, allowing high-priority messages to gain bus access quickly.
 
+<img src="https://global.discourse-cdn.com/digikey/optimized/3X/c/5/c5c2eca9e7158ffe411affb698e988c6099384d6_2_690x479.png">
+<img width=500 src="https://www.csselectronics.com/cdn/shop/files/twisted-can-bus-wiring-harness-high-low-green-yellow.svg?v=1633690039">
+<img src="https://global.discourse-cdn.com/digikey/optimized/3X/d/a/da223f7d56cfa8b3de142334531dcf363a3226ae_2_690x298.png">
+
 ## Components of CAN Bus System:
 1. **Nodes**: Each device connected to the CAN bus (e.g., sensors, actuators, microcontrollers).
 2. **Bus**: The physical medium (typically twisted-pair cables) that carries the signals between nodes.
@@ -65,3 +69,5 @@ A bus, in computing and digital technology, is an electronic pathway through whi
 
 # References
 https://en.wikipedia.org/wiki/CAN_bus
+https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial
+https://forum.digikey.com/t/overview-of-the-can-bus-protocol/21170
