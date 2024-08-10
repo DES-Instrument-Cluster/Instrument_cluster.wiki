@@ -69,6 +69,17 @@ A bus, in computing and digital technology, is an electronic pathway through whi
 3. **Flexibility and Scalability**: Easily add or remove nodes without significant changes to the system.
 4. **Real-Time Capabilities**: Supports real-time data transmission with prioritization.
 
+## CAN Controller Error States
+1. ERROR-ACTIVE:
+- The CAN controller has detected some errors but is still able to send and receive messages normally. In this state, when an error is detected, the controller sends an active error flag to the network.
+- The error counters (Transmit Error Counter or Receive Error Counter) are below 128. The controller remains fully active on the bus, participating in network communication and trying to correct any detected errors.
+2. ERROR-PASSIVE:
+- The CAN controller has detected a higher number of errors, indicating potential problems on the network. In this state, the controller behaves more cautiously, sending passive error flags when errors are detected.
+- The error counters are between 128 and 255. The controller is still on the bus but participates less actively in communication to avoid causing further issues.
+3. BUS-OFF:
+- The CAN controller has detected a critical level of errors and has effectively disconnected itself from the CAN bus. In this state, the controller no longer participates in bus communication.
+- The error counters have exceeded 255. Once in this state, the controller requires a reset or reinitialization to rejoin the network.
+
 # References
 https://en.wikipedia.org/wiki/CAN_bus
 
