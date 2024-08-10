@@ -70,6 +70,7 @@ A bus, in computing and digital technology, is an electronic pathway through whi
 4. **Real-Time Capabilities**: Supports real-time data transmission with prioritization.
 
 ## CAN Controller Error States
+![image](https://github.com/user-attachments/assets/7d7524b0-0106-4590-8deb-ccab84f0bf96)
 1. ERROR-ACTIVE:
 - The CAN controller has detected some errors but is still able to send and receive messages normally. In this state, when an error is detected, the controller sends an active error flag to the network.
 - The error counters (Transmit Error Counter or Receive Error Counter) are below 128. The controller remains fully active on the bus, participating in network communication and trying to correct any detected errors.
